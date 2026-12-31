@@ -1,0 +1,27 @@
+
+> test
+> node --test tests/*.test.mjs
+
+✔ only successful loads expose a count, including zero (2.7169ms)
+✔ initial error demo recovers with current filters and ignores duplicate retries (0.5675ms)
+✔ repeat mode fails on each retry until replaced by another simulation (0.5808ms)
+✔ switching to empty results cancels a pending error (0.5377ms)
+✔ disposing the catalog cancels a pending response (0.8404ms)
+✔ six unique products (1.8905ms)
+✔ category (0.3832ms)
+✔ ascending and descending without mutation (0.2037ms)
+✔ empty and search (0.2653ms)
+✔ synthetic event and rial conversion (0.2281ms)
+✔ category, query and price ordering compose without changing the source (1.227ms)
+✔ Persian search normalizes letters and half spaces on both sides (0.2288ms)
+✔ rapid inquiries complete once, only after the simulation finishes (3.5926ms)
+✔ failures remain retryable and only a successful retry converts (0.5453ms)
+✔ disposing a product page cancels its pending conversion (0.3483ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 280.0264

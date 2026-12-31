@@ -1,0 +1,8664 @@
+{
+  "assets": {
+    "public/images/aeropress.webp": {
+      "width": 1024,
+      "height": 1024,
+      "hasAlpha": true,
+      "bytes": 31426
+    },
+    "public/images/category-accessories.webp": {
+      "width": 800,
+      "height": 800,
+      "hasAlpha": true,
+      "bytes": 40090
+    },
+    "public/images/category-brewing.webp": {
+      "width": 800,
+      "height": 800,
+      "hasAlpha": true,
+      "bytes": 72112
+    },
+    "public/images/category-grinders.webp": {
+      "width": 800,
+      "height": 800,
+      "hasAlpha": true,
+      "bytes": 52674
+    },
+    "public/images/electric-grinder.webp": {
+      "width": 1024,
+      "height": 1024,
+      "hasAlpha": true,
+      "bytes": 59652
+    },
+    "public/images/guide-brewing.webp": {
+      "width": 1200,
+      "height": 900,
+      "hasAlpha": false,
+      "bytes": 119260
+    },
+    "public/images/hero-lifestyle.webp": {
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false,
+      "bytes": 94806
+    },
+    "public/images/hero.webp": {
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": true,
+      "bytes": 76724
+    },
+    "public/images/kettle.webp": {
+      "width": 1024,
+      "height": 1024,
+      "hasAlpha": true,
+      "bytes": 69496
+    },
+    "public/images/manual-grinder.webp": {
+      "width": 1024,
+      "height": 1024,
+      "hasAlpha": true,
+      "bytes": 68250
+    },
+    "public/images/scale.webp": {
+      "width": 1024,
+      "height": 1024,
+      "hasAlpha": true,
+      "bytes": 39166
+    },
+    "public/images/v60.webp": {
+      "width": 1024,
+      "height": 1024,
+      "hasAlpha": true,
+      "bytes": 95882
+    }
+  },
+  "runs": [
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img src=\"/images/hero.webp\" width=\"1536\" height=\"1024\" loading=\"eager\" fetchpriority=\"high\" alt=\"آسیاب برقی با مخزن دان",
+        "url": "http://127.0.0.1:3170/images/hero.webp",
+        "time": 776,
+        "size": 91597
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "hero.webp",
+          77024,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "category-grinders.webp",
+          52974,
+          "non-blocking"
+        ],
+        [
+          "category-brewing.webp",
+          72412,
+          "non-blocking"
+        ],
+        [
+          "category-accessories.webp",
+          40390,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/grinders",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img src=\"/images/category-grinders.webp\" alt=\"\" width=\"800\" height=\"800\" loading=\"eager\" fetchpriority=\"high\">",
+        "url": "http://127.0.0.1:3170/images/category-grinders.webp",
+        "time": 244,
+        "size": 23104
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-grinders.webp",
+          52974,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/brewing",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img src=\"/images/category-brewing.webp\" alt=\"دریپر روی قوری شیشه‌ای و قهوه‌ساز فشاری\" width=\"800\" height=\"800\" loading=",
+        "url": "http://127.0.0.1:3170/images/category-brewing.webp",
+        "time": 244,
+        "size": 23104
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-brewing.webp",
+          72412,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/accessories",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img src=\"/images/category-accessories.webp\" alt=\"ترازوی دیجیتال و کتل گردن‌غازی\" width=\"800\" height=\"800\" loading=\"eage",
+        "url": "http://127.0.0.1:3170/images/category-accessories.webp",
+        "time": 272,
+        "size": 23104
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-accessories.webp",
+          40390,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/manual-grinder.webp\" alt=\"آسیاب دستی قهوه\" width=\"1024\" height=\"1024\" loading=\"ea",
+        "url": "http://127.0.0.1:3170/images/manual-grinder.webp",
+        "time": 268,
+        "size": 86013
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/electric-grinder.webp\" alt=\"آسیاب برقی قهوه\" width=\"1024\" height=\"1024\" loading=\"",
+        "url": "http://127.0.0.1:3170/images/electric-grinder.webp",
+        "time": 236,
+        "size": 86013
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/v60",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/v60.webp\" alt=\"دریپر قهوه V60\" width=\"1024\" height=\"1024\" loading=\"eager\" fetchpr",
+        "url": "http://127.0.0.1:3170/images/v60.webp",
+        "time": 260,
+        "size": 86013
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/aeropress.webp\" alt=\"قهوه‌ساز اروپرس\" width=\"1024\" height=\"1024\" loading=\"eager\" ",
+        "url": "http://127.0.0.1:3170/images/aeropress.webp",
+        "time": 236,
+        "size": 86013
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/scale",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/scale.webp\" alt=\"ترازوی دیجیتال قهوه\" width=\"1024\" height=\"1024\" loading=\"eager\" ",
+        "url": "http://127.0.0.1:3170/images/scale.webp",
+        "time": 240,
+        "size": 86013
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/kettle",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/kettle.webp\" alt=\"کتل گردن‌غازی\" width=\"1024\" height=\"1024\" loading=\"eager\" fetch",
+        "url": "http://127.0.0.1:3170/images/kettle.webp",
+        "time": 284,
+        "size": 86013
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img src=\"/images/hero.webp\" width=\"1536\" height=\"1024\" loading=\"eager\" fetchpriority=\"high\" alt=\"آسیاب برقی با مخزن دان",
+        "url": "http://127.0.0.1:3170/images/hero.webp",
+        "time": 368,
+        "size": 77974
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "hero.webp",
+          77024,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "category-grinders.webp",
+          52974,
+          "non-blocking"
+        ],
+        [
+          "category-brewing.webp",
+          72412,
+          "non-blocking"
+        ],
+        [
+          "category-accessories.webp",
+          40390,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/grinders",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img src=\"/images/category-grinders.webp\" alt=\"\" width=\"800\" height=\"800\" loading=\"eager\" fetchpriority=\"high\">",
+        "url": "http://127.0.0.1:3170/images/category-grinders.webp",
+        "time": 244,
+        "size": 23104
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-grinders.webp",
+          52974,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/brewing",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img src=\"/images/category-brewing.webp\" alt=\"دریپر روی قوری شیشه‌ای و قهوه‌ساز فشاری\" width=\"800\" height=\"800\" loading=",
+        "url": "http://127.0.0.1:3170/images/category-brewing.webp",
+        "time": 252,
+        "size": 23104
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-brewing.webp",
+          72412,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/accessories",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img src=\"/images/category-accessories.webp\" alt=\"ترازوی دیجیتال و کتل گردن‌غازی\" width=\"800\" height=\"800\" loading=\"eage",
+        "url": "http://127.0.0.1:3170/images/category-accessories.webp",
+        "time": 256,
+        "size": 23104
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-accessories.webp",
+          40390,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/manual-grinder.webp\" alt=\"آسیاب دستی قهوه\" width=\"1024\" height=\"1024\" loading=\"ea",
+        "url": "http://127.0.0.1:3170/images/manual-grinder.webp",
+        "time": 300,
+        "size": 86013
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/electric-grinder.webp\" alt=\"آسیاب برقی قهوه\" width=\"1024\" height=\"1024\" loading=\"",
+        "url": "http://127.0.0.1:3170/images/electric-grinder.webp",
+        "time": 252,
+        "size": 86013
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/v60",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/v60.webp\" alt=\"دریپر قهوه V60\" width=\"1024\" height=\"1024\" loading=\"eager\" fetchpr",
+        "url": "http://127.0.0.1:3170/images/v60.webp",
+        "time": 284,
+        "size": 86013
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/aeropress.webp\" alt=\"قهوه‌ساز اروپرس\" width=\"1024\" height=\"1024\" loading=\"eager\" ",
+        "url": "http://127.0.0.1:3170/images/aeropress.webp",
+        "time": 284,
+        "size": 86013
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/scale",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/scale.webp\" alt=\"ترازوی دیجیتال قهوه\" width=\"1024\" height=\"1024\" loading=\"eager\" ",
+        "url": "http://127.0.0.1:3170/images/scale.webp",
+        "time": 292,
+        "size": 86013
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/kettle",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/kettle.webp\" alt=\"کتل گردن‌غازی\" width=\"1024\" height=\"1024\" loading=\"eager\" fetch",
+        "url": "http://127.0.0.1:3170/images/kettle.webp",
+        "time": 284,
+        "size": 86013
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img src=\"/images/hero.webp\" width=\"1536\" height=\"1024\" loading=\"eager\" fetchpriority=\"high\" alt=\"آسیاب برقی با مخزن دان",
+        "url": "http://127.0.0.1:3170/images/hero.webp",
+        "time": 392,
+        "size": 240459
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "hero.webp",
+          77024,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "category-grinders.webp",
+          52974,
+          "non-blocking"
+        ],
+        [
+          "category-brewing.webp",
+          72412,
+          "non-blocking"
+        ],
+        [
+          "category-accessories.webp",
+          40390,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "ce71a676-cbe0-451d-9951-8e0d5a5a58ea.json",
+          388,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/grinders",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img src=\"/images/manual-grinder.webp\" alt=\"\" width=\"1024\" height=\"1024\" loading=\"lazy\" decoding=\"async\">",
+        "url": "http://127.0.0.1:3170/images/manual-grinder.webp",
+        "time": 276,
+        "size": 65992
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-grinders.webp",
+          52974,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/brewing",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img src=\"/images/aeropress.webp\" alt=\"\" width=\"1024\" height=\"1024\" loading=\"lazy\" decoding=\"async\">",
+        "url": "http://127.0.0.1:3170/images/aeropress.webp",
+        "time": 288,
+        "size": 65992
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-brewing.webp",
+          72412,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/accessories",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img src=\"/images/scale.webp\" alt=\"\" width=\"1024\" height=\"1024\" loading=\"lazy\" decoding=\"async\">",
+        "url": "http://127.0.0.1:3170/images/scale.webp",
+        "time": 460,
+        "size": 65992
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-accessories.webp",
+          40390,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/manual-grinder.webp\" alt=\"آسیاب دستی قهوه\" width=\"1024\" height=\"1024\" loading=\"ea",
+        "url": "http://127.0.0.1:3170/images/manual-grinder.webp",
+        "time": 252,
+        "size": 85131
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/electric-grinder.webp\" alt=\"آسیاب برقی قهوه\" width=\"1024\" height=\"1024\" loading=\"",
+        "url": "http://127.0.0.1:3170/images/electric-grinder.webp",
+        "time": 316,
+        "size": 85131
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/v60",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/v60.webp\" alt=\"دریپر قهوه V60\" width=\"1024\" height=\"1024\" loading=\"eager\" fetchpr",
+        "url": "http://127.0.0.1:3170/images/v60.webp",
+        "time": 340,
+        "size": 85131
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/aeropress.webp\" alt=\"قهوه‌ساز اروپرس\" width=\"1024\" height=\"1024\" loading=\"eager\" ",
+        "url": "http://127.0.0.1:3170/images/aeropress.webp",
+        "time": 248,
+        "size": 85131
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/scale",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/scale.webp\" alt=\"ترازوی دیجیتال قهوه\" width=\"1024\" height=\"1024\" loading=\"eager\" ",
+        "url": "http://127.0.0.1:3170/images/scale.webp",
+        "time": 280,
+        "size": 85131
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/kettle",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/kettle.webp\" alt=\"کتل گردن‌غازی\" width=\"1024\" height=\"1024\" loading=\"eager\" fetch",
+        "url": "http://127.0.0.1:3170/images/kettle.webp",
+        "time": 264,
+        "size": 85131
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img src=\"/images/hero.webp\" width=\"1536\" height=\"1024\" loading=\"eager\" fetchpriority=\"high\" alt=\"آسیاب برقی با مخزن دان",
+        "url": "http://127.0.0.1:3170/images/hero.webp",
+        "time": 500,
+        "size": 293046
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "hero.webp",
+          77024,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "category-grinders.webp",
+          52974,
+          "non-blocking"
+        ],
+        [
+          "category-brewing.webp",
+          72412,
+          "non-blocking"
+        ],
+        [
+          "category-accessories.webp",
+          40390,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "guide-brewing.webp",
+          119560,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/grinders",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img src=\"/images/manual-grinder.webp\" alt=\"\" width=\"1024\" height=\"1024\" loading=\"lazy\" decoding=\"async\">",
+        "url": "http://127.0.0.1:3170/images/manual-grinder.webp",
+        "time": 276,
+        "size": 56540
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-grinders.webp",
+          52974,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/brewing",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img src=\"/images/v60.webp\" alt=\"\" width=\"1024\" height=\"1024\" loading=\"lazy\" decoding=\"async\">",
+        "url": "http://127.0.0.1:3170/images/v60.webp",
+        "time": 412,
+        "size": 56540
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-brewing.webp",
+          72412,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/accessories",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img src=\"/images/scale.webp\" alt=\"\" width=\"1024\" height=\"1024\" loading=\"lazy\" decoding=\"async\">",
+        "url": "http://127.0.0.1:3170/images/scale.webp",
+        "time": 328,
+        "size": 56540
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-accessories.webp",
+          40390,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/manual-grinder.webp\" alt=\"آسیاب دستی قهوه\" width=\"1024\" height=\"1024\" loading=\"ea",
+        "url": "http://127.0.0.1:3170/images/manual-grinder.webp",
+        "time": 212,
+        "size": 152100
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/electric-grinder.webp\" alt=\"آسیاب برقی قهوه\" width=\"1024\" height=\"1024\" loading=\"",
+        "url": "http://127.0.0.1:3170/images/electric-grinder.webp",
+        "time": 312,
+        "size": 152100
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/v60",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/v60.webp\" alt=\"دریپر قهوه V60\" width=\"1024\" height=\"1024\" loading=\"eager\" fetchpr",
+        "url": "http://127.0.0.1:3170/images/v60.webp",
+        "time": 328,
+        "size": 152100
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/aeropress.webp\" alt=\"قهوه‌ساز اروپرس\" width=\"1024\" height=\"1024\" loading=\"eager\" ",
+        "url": "http://127.0.0.1:3170/images/aeropress.webp",
+        "time": 264,
+        "size": 152100
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/scale",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/scale.webp\" alt=\"ترازوی دیجیتال قهوه\" width=\"1024\" height=\"1024\" loading=\"eager\" ",
+        "url": "http://127.0.0.1:3170/images/scale.webp",
+        "time": 292,
+        "size": 152100
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/kettle",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/kettle.webp\" alt=\"کتل گردن‌غازی\" width=\"1024\" height=\"1024\" loading=\"eager\" fetch",
+        "url": "http://127.0.0.1:3170/images/kettle.webp",
+        "time": 352,
+        "size": 152100
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img src=\"/images/hero.webp\" width=\"1536\" height=\"1024\" loading=\"eager\" fetchpriority=\"high\" alt=\"آسیاب برقی با مخزن دان",
+        "url": "http://127.0.0.1:3170/images/hero.webp",
+        "time": 364,
+        "size": 321785
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "hero.webp",
+          77024,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "category-grinders.webp",
+          52974,
+          "non-blocking"
+        ],
+        [
+          "category-brewing.webp",
+          72412,
+          "non-blocking"
+        ],
+        [
+          "category-accessories.webp",
+          40390,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/grinders",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img src=\"/images/electric-grinder.webp\" alt=\"\" width=\"1024\" height=\"1024\" loading=\"lazy\" decoding=\"async\">",
+        "url": "http://127.0.0.1:3170/images/electric-grinder.webp",
+        "time": 348,
+        "size": 70896
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-grinders.webp",
+          52974,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "ce71a676-cbe0-451d-9951-8e0d5a5a58ea.json",
+          388,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/brewing",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img src=\"/images/aeropress.webp\" alt=\"\" width=\"1024\" height=\"1024\" loading=\"lazy\" decoding=\"async\">",
+        "url": "http://127.0.0.1:3170/images/aeropress.webp",
+        "time": 260,
+        "size": 70896
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-brewing.webp",
+          72412,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/accessories",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img src=\"/images/kettle.webp\" alt=\"\" width=\"1024\" height=\"1024\" loading=\"lazy\" decoding=\"async\">",
+        "url": "http://127.0.0.1:3170/images/kettle.webp",
+        "time": 252,
+        "size": 70896
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-accessories.webp",
+          40390,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/manual-grinder.webp\" alt=\"آسیاب دستی قهوه\" width=\"1024\" height=\"1024\" loading=\"ea",
+        "url": "http://127.0.0.1:3170/images/manual-grinder.webp",
+        "time": 396,
+        "size": 255151
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/electric-grinder.webp\" alt=\"آسیاب برقی قهوه\" width=\"1024\" height=\"1024\" loading=\"",
+        "url": "http://127.0.0.1:3170/images/electric-grinder.webp",
+        "time": 312,
+        "size": 255151
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/v60",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/v60.webp\" alt=\"دریپر قهوه V60\" width=\"1024\" height=\"1024\" loading=\"eager\" fetchpr",
+        "url": "http://127.0.0.1:3170/images/v60.webp",
+        "time": 296,
+        "size": 255151
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/aeropress.webp\" alt=\"قهوه‌ساز اروپرس\" width=\"1024\" height=\"1024\" loading=\"eager\" ",
+        "url": "http://127.0.0.1:3170/images/aeropress.webp",
+        "time": 308,
+        "size": 255151
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/scale",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/scale.webp\" alt=\"ترازوی دیجیتال قهوه\" width=\"1024\" height=\"1024\" loading=\"eager\" ",
+        "url": "http://127.0.0.1:3170/images/scale.webp",
+        "time": 288,
+        "size": 255151
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/kettle",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/kettle.webp\" alt=\"کتل گردن‌غازی\" width=\"1024\" height=\"1024\" loading=\"eager\" fetch",
+        "url": "http://127.0.0.1:3170/images/kettle.webp",
+        "time": 328,
+        "size": 255151
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img src=\"/images/hero.webp\" width=\"1536\" height=\"1024\" loading=\"eager\" fetchpriority=\"high\" alt=\"آسیاب برقی با مخزن دان",
+        "url": "http://127.0.0.1:3170/images/hero.webp",
+        "time": 408,
+        "size": 321785
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "hero.webp",
+          77024,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "category-grinders.webp",
+          52974,
+          "non-blocking"
+        ],
+        [
+          "category-brewing.webp",
+          72412,
+          "non-blocking"
+        ],
+        [
+          "category-accessories.webp",
+          40390,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "ce71a676-cbe0-451d-9951-8e0d5a5a58ea.json",
+          388,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/grinders",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img src=\"/images/electric-grinder.webp\" alt=\"\" width=\"1024\" height=\"1024\" loading=\"lazy\" decoding=\"async\">",
+        "url": "http://127.0.0.1:3170/images/electric-grinder.webp",
+        "time": 288,
+        "size": 70896
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-grinders.webp",
+          52974,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/brewing",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img src=\"/images/aeropress.webp\" alt=\"\" width=\"1024\" height=\"1024\" loading=\"lazy\" decoding=\"async\">",
+        "url": "http://127.0.0.1:3170/images/aeropress.webp",
+        "time": 372,
+        "size": 70896
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-brewing.webp",
+          72412,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/category/accessories",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img src=\"/images/kettle.webp\" alt=\"\" width=\"1024\" height=\"1024\" loading=\"lazy\" decoding=\"async\">",
+        "url": "http://127.0.0.1:3170/images/kettle.webp",
+        "time": 308,
+        "size": 70896
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "category-accessories.webp",
+          40390,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/manual-grinder.webp\" alt=\"آسیاب دستی قهوه\" width=\"1024\" height=\"1024\" loading=\"ea",
+        "url": "http://127.0.0.1:3170/images/manual-grinder.webp",
+        "time": 304,
+        "size": 255151
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/electric-grinder.webp\" alt=\"آسیاب برقی قهوه\" width=\"1024\" height=\"1024\" loading=\"",
+        "url": "http://127.0.0.1:3170/images/electric-grinder.webp",
+        "time": 344,
+        "size": 255151
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "electric-grinder.webp",
+          59952,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "manual-grinder.webp",
+          68550,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/v60",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/v60.webp\" alt=\"دریپر قهوه V60\" width=\"1024\" height=\"1024\" loading=\"eager\" fetchpr",
+        "url": "http://127.0.0.1:3170/images/v60.webp",
+        "time": 328,
+        "size": 255151
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/aeropress.webp\" alt=\"قهوه‌ساز اروپرس\" width=\"1024\" height=\"1024\" loading=\"eager\" ",
+        "url": "http://127.0.0.1:3170/images/aeropress.webp",
+        "time": 324,
+        "size": 255151
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "aeropress.webp",
+          31726,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "v60.webp",
+          96182,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/scale",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/scale.webp\" alt=\"ترازوی دیجیتال قهوه\" width=\"1024\" height=\"1024\" loading=\"eager\" ",
+        "url": "http://127.0.0.1:3170/images/scale.webp",
+        "time": 416,
+        "size": 255151
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    },
+    {
+      "path": "/product/kettle",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "lcp": {
+        "element": "<img class=\"detail-image\" src=\"/images/kettle.webp\" alt=\"کتل گردن‌غازی\" width=\"1024\" height=\"1024\" loading=\"eager\" fetch",
+        "url": "http://127.0.0.1:3170/images/kettle.webp",
+        "time": 324,
+        "size": 255151
+      },
+      "resources": [
+        [
+          "entry._dbv8YBx.css",
+          250482,
+          "blocking"
+        ],
+        [
+          "D5a4idNh.js",
+          199569,
+          "non-blocking"
+        ],
+        [
+          "BVl8mxv6.js",
+          4356,
+          "non-blocking"
+        ],
+        [
+          "B7sVjxWZ.js",
+          3766,
+          "non-blocking"
+        ],
+        [
+          "CWfw46cz.js",
+          711,
+          "non-blocking"
+        ],
+        [
+          "kettle.webp",
+          69796,
+          "non-blocking"
+        ],
+        [
+          "DzYP_BXP.js",
+          4069,
+          "non-blocking"
+        ],
+        [
+          "D_Q77-TM.js",
+          3778,
+          "non-blocking"
+        ],
+        [
+          "Vazirmatn.woff2",
+          111452,
+          "non-blocking"
+        ],
+        [
+          "scale.webp",
+          39466,
+          "non-blocking"
+        ],
+        [
+          "favicon.ico",
+          378,
+          "non-blocking"
+        ],
+        [
+          "DGfOQEfI.js",
+          5864,
+          "non-blocking"
+        ],
+        [
+          "QixApLPW.js",
+          8264,
+          "non-blocking"
+        ],
+        [
+          "Djvx5AMK.js",
+          1847,
+          "non-blocking"
+        ]
+      ],
+      "overflow": 0
+    }
+  ],
+  "rows": [
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/hero.webp",
+      "role": "hero",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 514.328125,
+      "w": 395.203125,
+      "h": 263.46875,
+      "contentW": 395,
+      "contentH": 263,
+      "selected": "/images/hero.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/category-grinders.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 947.15625,
+      "w": 161.09375,
+      "h": 144,
+      "contentW": 161,
+      "contentH": 144,
+      "selected": "/images/category-grinders.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/category-brewing.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1131.15625,
+      "w": 161.09375,
+      "h": 144,
+      "contentW": 161,
+      "contentH": 144,
+      "selected": "/images/category-brewing.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/category-accessories.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1315.15625,
+      "w": 161.09375,
+      "h": 144,
+      "contentW": 161,
+      "contentH": 144,
+      "selected": "/images/category-accessories.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1807.046875,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1807.046875,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2151.578125,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2151.578125,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2496.109375,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2496.109375,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/guide-brewing.webp",
+      "role": "guide-image",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 3634.09375,
+      "w": 310,
+      "h": 232.5,
+      "contentW": 310,
+      "contentH": 233,
+      "selected": "/images/guide-brewing.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/category-grinders.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 373.640625,
+      "w": 152,
+      "h": 152,
+      "contentW": 152,
+      "contentH": 152,
+      "selected": "/images/category-grinders.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 707.640625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 707.640625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/category-brewing.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 373.640625,
+      "w": 152,
+      "h": 152,
+      "contentW": 152,
+      "contentH": 152,
+      "selected": "/images/category-brewing.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 707.640625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 707.640625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/category-accessories.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 373.640625,
+      "w": 152,
+      "h": 152,
+      "contentW": 152,
+      "contentH": 152,
+      "selected": "/images/category-accessories.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 707.640625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 707.640625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/manual-grinder.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 231.640625,
+      "w": 358,
+      "h": 358,
+      "contentW": 293.5624,
+      "contentH": 293.5624,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1233.390625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/electric-grinder.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 231.640625,
+      "w": 358,
+      "h": 358,
+      "contentW": 293.5624,
+      "contentH": 293.5624,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1233.390625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/product/v60",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/v60.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 231.640625,
+      "w": 358,
+      "h": 358,
+      "contentW": 293.5624,
+      "contentH": 293.5624,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/product/v60",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1233.390625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/aeropress.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 231.640625,
+      "w": 358,
+      "h": 358,
+      "contentW": 293.5624,
+      "contentH": 293.5624,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1233.390625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/product/scale",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/scale.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 231.640625,
+      "w": 358,
+      "h": 358,
+      "contentW": 293.5624,
+      "contentH": 293.5624,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/product/scale",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1233.390625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/kettle",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/kettle.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 231.640625,
+      "w": 358,
+      "h": 358,
+      "contentW": 293.5624,
+      "contentH": 293.5624,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/kettle",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1233.390625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/hero.webp",
+      "role": "hero",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 514.328125,
+      "w": 395.203125,
+      "h": 263.46875,
+      "contentW": 395,
+      "contentH": 263,
+      "selected": "/images/hero.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/category-grinders.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 947.15625,
+      "w": 161.09375,
+      "h": 144,
+      "contentW": 161,
+      "contentH": 144,
+      "selected": "/images/category-grinders.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/category-brewing.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1131.15625,
+      "w": 161.09375,
+      "h": 144,
+      "contentW": 161,
+      "contentH": 144,
+      "selected": "/images/category-brewing.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/category-accessories.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1315.15625,
+      "w": 161.09375,
+      "h": 144,
+      "contentW": 161,
+      "contentH": 144,
+      "selected": "/images/category-accessories.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1807.046875,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1807.046875,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2151.578125,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2151.578125,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2496.109375,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2496.109375,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/guide-brewing.webp",
+      "role": "guide-image",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 3634.09375,
+      "w": 310,
+      "h": 232.5,
+      "contentW": 310,
+      "contentH": 233,
+      "selected": "/images/guide-brewing.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/category-grinders.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 373.640625,
+      "w": 152,
+      "h": 152,
+      "contentW": 152,
+      "contentH": 152,
+      "selected": "/images/category-grinders.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 707.640625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 707.640625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/category-brewing.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 373.640625,
+      "w": 152,
+      "h": 152,
+      "contentW": 152,
+      "contentH": 152,
+      "selected": "/images/category-brewing.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 707.640625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 707.640625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/category-accessories.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 373.640625,
+      "w": 152,
+      "h": 152,
+      "contentW": 152,
+      "contentH": 152,
+      "selected": "/images/category-accessories.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 707.640625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 707.640625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/manual-grinder.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 231.640625,
+      "w": 358,
+      "h": 358,
+      "contentW": 293.5624,
+      "contentH": 293.5624,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1233.390625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/electric-grinder.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 231.640625,
+      "w": 358,
+      "h": 358,
+      "contentW": 293.5624,
+      "contentH": 293.5624,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1233.390625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/product/v60",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/v60.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 231.640625,
+      "w": 358,
+      "h": 358,
+      "contentW": 293.5624,
+      "contentH": 293.5624,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/product/v60",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1233.390625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/aeropress.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 231.640625,
+      "w": 358,
+      "h": 358,
+      "contentW": 293.5624,
+      "contentH": 293.5624,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1233.390625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/product/scale",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/scale.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 231.640625,
+      "w": 358,
+      "h": 358,
+      "contentW": 293.5624,
+      "contentH": 293.5624,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/product/scale",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1233.390625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/kettle",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/kettle.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 231.640625,
+      "w": 358,
+      "h": 358,
+      "contentW": 293.5624,
+      "contentH": 293.5624,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/kettle",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1233.390625,
+      "w": 171,
+      "h": 171,
+      "contentW": 140.25,
+      "contentH": 140.25,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/hero.webp",
+      "role": "hero",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 212.015625,
+      "w": 565.171875,
+      "h": 376.78125,
+      "contentW": 565,
+      "contentH": 377,
+      "selected": "/images/hero.webp"
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-grinders.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 779.078125,
+      "w": 331.1875,
+      "h": 144,
+      "contentW": 331,
+      "contentH": 144,
+      "selected": "/images/category-grinders.webp"
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-brewing.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 963.078125,
+      "w": 331.1875,
+      "h": 144,
+      "contentW": 331,
+      "contentH": 144,
+      "selected": "/images/category-brewing.webp"
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-accessories.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1147.078125,
+      "w": 331.1875,
+      "h": 144,
+      "contentW": 331,
+      "contentH": 144,
+      "selected": "/images/category-accessories.webp"
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1598.96875,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1598.96875,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2222.3125,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2222.3125,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2845.65625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2845.65625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/guide-brewing.webp",
+      "role": "guide-image",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 4111.5625,
+      "w": 688,
+      "h": 516,
+      "contentW": 688,
+      "contentH": 516,
+      "selected": "/images/guide-brewing.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-grinders.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 271.640625,
+      "w": 216,
+      "h": 216,
+      "contentW": 216,
+      "contentH": 216,
+      "selected": "/images/category-grinders.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 641.640625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 641.640625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-brewing.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 271.640625,
+      "w": 216,
+      "h": 216,
+      "contentW": 216,
+      "contentH": 216,
+      "selected": "/images/category-brewing.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 641.640625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 641.640625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-accessories.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 271.640625,
+      "w": 216,
+      "h": 216,
+      "contentW": 216,
+      "contentH": 216,
+      "selected": "/images/category-accessories.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 641.640625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 641.640625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/manual-grinder.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 239.640625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 890.390625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/electric-grinder.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 239.640625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 890.390625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/product/v60",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/v60.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 239.640625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/product/v60",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 890.390625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/aeropress.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 239.640625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 890.390625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/product/scale",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/scale.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 239.640625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/product/scale",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 890.390625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/kettle",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/kettle.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 239.640625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/kettle",
+      "width": 768,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 890.390625,
+      "w": 356,
+      "h": 356,
+      "contentW": 291.9376,
+      "contentH": 291.9376,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/hero.webp",
+      "role": "hero",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 217.203125,
+      "w": 662.390625,
+      "h": 441.59375,
+      "contentW": 662,
+      "contentH": 442,
+      "selected": "/images/hero.webp"
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-grinders.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 987.59375,
+      "w": 266.65625,
+      "h": 160,
+      "contentW": 267,
+      "contentH": 160,
+      "selected": "/images/category-grinders.webp"
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-brewing.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 987.59375,
+      "w": 266.65625,
+      "h": 160,
+      "contentW": 267,
+      "contentH": 160,
+      "selected": "/images/category-brewing.webp"
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-accessories.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 987.59375,
+      "w": 266.65625,
+      "h": 160,
+      "contentW": 267,
+      "contentH": 160,
+      "selected": "/images/category-accessories.webp"
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1567.1875,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1567.1875,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1567.1875,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2151.1875,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2151.1875,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2151.1875,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/guide-brewing.webp",
+      "role": "guide-image",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 3055.0625,
+      "w": 366,
+      "h": 274.5,
+      "contentW": 366,
+      "contentH": 275,
+      "selected": "/images/guide-brewing.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-grinders.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 274,
+      "w": 216,
+      "h": 216,
+      "contentW": 216,
+      "contentH": 216,
+      "selected": "/images/category-grinders.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-brewing.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 274,
+      "w": 216,
+      "h": 216,
+      "contentW": 216,
+      "contentH": 216,
+      "selected": "/images/category-brewing.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-accessories.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 274,
+      "w": 216,
+      "h": 216,
+      "contentW": 216,
+      "contentH": 216,
+      "selected": "/images/category-accessories.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/manual-grinder.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 476,
+      "h": 476,
+      "contentW": 390.3438,
+      "contentH": 390.3438,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 954.265625,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/electric-grinder.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 476,
+      "h": 476,
+      "contentW": 390.3438,
+      "contentH": 390.3438,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 954.265625,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/product/v60",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/v60.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 476,
+      "h": 476,
+      "contentW": 390.3438,
+      "contentH": 390.3438,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/product/v60",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 954.265625,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/aeropress.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 476,
+      "h": 476,
+      "contentW": 390.3438,
+      "contentH": 390.3438,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 954.265625,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/product/scale",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/scale.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 476,
+      "h": 476,
+      "contentW": 390.3438,
+      "contentH": 390.3438,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/product/scale",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 954.265625,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/kettle",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/kettle.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 476,
+      "h": 476,
+      "contentW": 390.3438,
+      "contentH": 390.3438,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/kettle",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 954.265625,
+      "w": 312.65625,
+      "h": 312.65625,
+      "contentW": 256.75,
+      "contentH": 256.75,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/hero.webp",
+      "role": "hero",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 218.1328125,
+      "w": 694.703125,
+      "h": 463.140625,
+      "contentW": 695,
+      "contentH": 463,
+      "selected": "/images/hero.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-grinders.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1010.21875,
+      "w": 221.75,
+      "h": 204.796875,
+      "contentW": 222,
+      "contentH": 205,
+      "selected": "/images/category-grinders.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-brewing.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1010.21875,
+      "w": 221.75,
+      "h": 204.796875,
+      "contentW": 222,
+      "contentH": 205,
+      "selected": "/images/category-brewing.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-accessories.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1010.21875,
+      "w": 221.75,
+      "h": 204.796875,
+      "contentW": 222,
+      "contentH": 205,
+      "selected": "/images/category-accessories.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1590.609375,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1590.609375,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1590.609375,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2270.609375,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2270.609375,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2270.609375,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/guide-brewing.webp",
+      "role": "guide-image",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 3237.484375,
+      "w": 486,
+      "h": 364.5,
+      "contentW": 486,
+      "contentH": 365,
+      "selected": "/images/guide-brewing.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-grinders.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 274,
+      "w": 216,
+      "h": 216,
+      "contentW": 216,
+      "contentH": 216,
+      "selected": "/images/category-grinders.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-brewing.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 274,
+      "w": 216,
+      "h": 216,
+      "contentW": 216,
+      "contentH": 216,
+      "selected": "/images/category-brewing.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/category-accessories.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 274,
+      "w": 216,
+      "h": 216,
+      "contentW": 216,
+      "contentH": 216,
+      "selected": "/images/category-accessories.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/manual-grinder.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 616,
+      "h": 616,
+      "contentW": 505.125,
+      "contentH": 505.125,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1027,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/electric-grinder.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 616,
+      "h": 616,
+      "contentW": 505.125,
+      "contentH": 505.125,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1027,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/product/v60",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/v60.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 616,
+      "h": 616,
+      "contentW": 505.125,
+      "contentH": 505.125,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/product/v60",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1027,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/aeropress.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 616,
+      "h": 616,
+      "contentW": 505.125,
+      "contentH": 505.125,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1027,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/product/scale",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/scale.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 616,
+      "h": 616,
+      "contentW": 505.125,
+      "contentH": 505.125,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/product/scale",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1027,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/kettle",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/kettle.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 616,
+      "h": 616,
+      "contentW": 505.125,
+      "contentH": 505.125,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/kettle",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1027,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/hero.webp",
+      "role": "hero",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 218.1328125,
+      "w": 694.703125,
+      "h": 463.140625,
+      "contentW": 695,
+      "contentH": 463,
+      "selected": "/images/hero.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/category-grinders.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1010.21875,
+      "w": 221.75,
+      "h": 204.796875,
+      "contentW": 222,
+      "contentH": 205,
+      "selected": "/images/category-grinders.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/category-brewing.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1010.21875,
+      "w": 221.75,
+      "h": 204.796875,
+      "contentW": 222,
+      "contentH": 205,
+      "selected": "/images/category-brewing.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/category-accessories.webp",
+      "role": "tile",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1010.21875,
+      "w": 221.75,
+      "h": 204.796875,
+      "contentW": 222,
+      "contentH": 205,
+      "selected": "/images/category-accessories.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1590.609375,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1590.609375,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1590.609375,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2270.609375,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2270.609375,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 2270.609375,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/guide-brewing.webp",
+      "role": "guide-image",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 3237.484375,
+      "w": 486,
+      "h": 364.5,
+      "contentW": 486,
+      "contentH": 365,
+      "selected": "/images/guide-brewing.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/category-grinders.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 274,
+      "w": 216,
+      "h": 216,
+      "contentW": 216,
+      "contentH": 216,
+      "selected": "/images/category-grinders.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/category/grinders",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/category-brewing.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 274,
+      "w": 216,
+      "h": 216,
+      "contentW": 216,
+      "contentH": 216,
+      "selected": "/images/category-brewing.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/category/brewing",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/category-accessories.webp",
+      "role": "banner",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 274,
+      "w": 216,
+      "h": 216,
+      "contentW": 216,
+      "contentH": 216,
+      "selected": "/images/category-accessories.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/category/accessories",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "above",
+      "top": 652,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/manual-grinder.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 616,
+      "h": 616,
+      "contentW": 505.125,
+      "contentH": 505.125,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/product/manual-grinder",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/electric-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1027,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/electric-grinder.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 616,
+      "h": 616,
+      "contentW": 505.125,
+      "contentH": 505.125,
+      "selected": "/images/electric-grinder.webp"
+    },
+    {
+      "path": "/product/electric-grinder",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/manual-grinder.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1027,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/manual-grinder.webp"
+    },
+    {
+      "path": "/product/v60",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/v60.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 616,
+      "h": 616,
+      "contentW": 505.125,
+      "contentH": 505.125,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/product/v60",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/aeropress.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1027,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/aeropress.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 616,
+      "h": 616,
+      "contentW": 505.125,
+      "contentH": 505.125,
+      "selected": "/images/aeropress.webp"
+    },
+    {
+      "path": "/product/aeropress",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/v60.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1027,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/v60.webp"
+    },
+    {
+      "path": "/product/scale",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/scale.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 616,
+      "h": 616,
+      "contentW": 505.125,
+      "contentH": 505.125,
+      "selected": "/images/scale.webp"
+    },
+    {
+      "path": "/product/scale",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/kettle.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1027,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/kettle",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/kettle.webp",
+      "role": "detail-image",
+      "loading": "eager",
+      "priority": "high",
+      "fold": "above",
+      "top": 242,
+      "w": 616,
+      "h": 616,
+      "contentW": 505.125,
+      "contentH": 505.125,
+      "selected": "/images/kettle.webp"
+    },
+    {
+      "path": "/product/kettle",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "src": "/images/scale.webp",
+      "role": "card",
+      "loading": "lazy",
+      "priority": "auto",
+      "fold": "below",
+      "top": 1027,
+      "w": 408.65625,
+      "h": 408.65625,
+      "contentW": 335.4688,
+      "contentH": 335.4688,
+      "selected": "/images/scale.webp"
+    }
+  ]
+}

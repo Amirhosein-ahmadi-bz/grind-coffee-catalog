@@ -1,0 +1,76 @@
+
+> build
+> nuxt build
+
+T  Building Nuxt for production...
+|
+•  Nuxt 4.4.5 (with Nitro 2.14.0, Vite 7.3.8 and Vue 3.5.48)
+|
+•  Nitro preset: node-server
+i Building client...
+i vite v7.3.8 building client environment for production...
+npm.cmd : 
+At line:2 char:70
++ ... ite-Output $LASTEXITCODE; npm.cmd run build *> ui12-build.log; Write- ...
++                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ WARN  [plugin nuxt:module-preload-polyfill] Sourcemap is likely to be incorrect: a plugin 
+(nuxt:module-preload-polyfill) was used to transform files, but didn't generate a sourcemap for the transformation. 
+Consult the plugin documentation for help
+
+i transforming...
+i ✓ 166 modules transformed.
+i rendering chunks...
+i computing gzip size...
+i ../node_modules/.cache/nuxt/.nuxt/dist/client/manifest.json                   2.58 kB │ gzip:  0.49 kB
+i ../node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/error-500.DBWf9FGj.css    1.91 kB │ gzip:  0.73 kB
+i ../node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/error-404.C-Ezrlz-.css    2.43 kB │ gzip:  0.86 kB
+i ../node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/entry._dbv8YBx.css      250.18 kB │ gzip: 35.86 kB
+i ../node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/CWfw46cz.js               0.41 kB │ gzip:  0.26 kB
+i ../node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/Djvx5AMK.js               1.55 kB │ gzip:  0.88 kB
+i ../node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/B7sVjxWZ.js               3.47 kB │ gzip:  1.64 kB
+i ../node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/D_Q77-TM.js               3.48 kB │ gzip:  1.56 kB
+i ../node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/DzYP_BXP.js               3.77 kB │ gzip:  1.70 kB
+i ../node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/BVl8mxv6.js               4.06 kB │ gzip:  2.04 kB
+i ../node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/DGfOQEfI.js               5.56 kB │ gzip:  2.29 kB
+i ../node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/QixApLPW.js               7.96 kB │ gzip:  3.36 kB
+i ../node_modules/.cache/nuxt/.nuxt/dist/client/_nuxt/D5a4idNh.js             199.27 kB │ gzip: 74.96 kB
+i ✓ built in 2.59s
+√ Client built in 2614ms
+i Building server...
+i vite v7.3.8 building ssr environment for production...
+i transforming...
+i ✓ 99 modules transformed.
+i rendering chunks...
+i ✓ built in 1.20s
+√ Server built in 1226ms
+[nitro] √ Generated public .output/public
+[nitro] i Building Nuxt Nitro server (preset: node-server, compatibility date: 2025-07-15)
+[nitro] √ Nuxt Nitro server built
+  ├─ .output/server/chunks/_/error-500.mjs (5.09 kB) (2.07 kB gzip)
+  ├─ .output/server/chunks/_/nitro.mjs (174 kB) (43.2 kB gzip)
+  ├─ .output/server/chunks/build/_slug_-BT6BDKBJ.mjs (6.93 kB) (2.52 kB gzip)
+  ├─ .output/server/chunks/build/_slug_-CrQdp76t.mjs (3.73 kB) (1.42 kB gzip)
+  ├─ .output/server/chunks/build/CatalogGrid-B3yDXeBg.mjs (12.9 kB) (3.78 kB gzip)
+  ├─ .output/server/chunks/build/client.precomputed.mjs (6.18 kB) (882 B gzip)
+  ├─ .output/server/chunks/build/composables-DSrzgqgZ.mjs (922 B) (420 B gzip)
+  ├─ .output/server/chunks/build/error-404-DLYZEvsb.mjs (5.62 kB) (2.26 kB gzip)
+  ├─ .output/server/chunks/build/error-404-styles.BnASI6TY.mjs (2.72 kB) (987 B gzip)
+  ├─ .output/server/chunks/build/error-500-C7jIrTvZ.mjs (4.84 kB) (1.99 kB gzip)
+  ├─ .output/server/chunks/build/error-500-styles.COO-KfX-.mjs (2.19 kB) (866 B gzip)
+  ├─ .output/server/chunks/build/pages-DZE0gqwp.mjs (10.1 kB) (2.97 kB gzip)
+  ├─ .output/server/chunks/build/server.mjs (62.4 kB) (15.8 kB gzip)
+  ├─ .output/server/chunks/build/SiteFooter-styles.zTMbFrq8.mjs (2.23 kB) (749 B gzip)
+  ├─ .output/server/chunks/build/SiteHeader-styles.ByC3hUgs.mjs (3.16 kB) (1.13 kB gzip)
+  ├─ .output/server/chunks/build/styles.mjs (1.24 kB) (372 B gzip)
+  ├─ .output/server/chunks/build/usePageSeo-lWriq_cn.mjs (7.72 kB) (2.52 kB gzip)
+  ├─ .output/server/chunks/routes/renderer.mjs (16.7 kB) (5.11 kB gzip)
+  ├─ .output/server/chunks/virtual/_virtual_spa-template.mjs (94 B) (100 B gzip)
+  ├─ .output/server/index.mjs (1.71 kB) (751 B gzip)
+  └─ .output/server/package.json (745 B) (336 B gzip)
+Σ Total size: 2.42 MB (589 kB gzip)
+[nitro] √ You can preview this build using node .output/server/index.mjs
+|
+—  ✨ Build complete!

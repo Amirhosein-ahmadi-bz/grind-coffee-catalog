@@ -1,0 +1,161 @@
+diff --git a/app/components/CatalogGrid.vue b/app/components/CatalogGrid.vue
+index 97c5fcb..ff662ec 100644
+--- a/app/components/CatalogGrid.vue
++++ b/app/components/CatalogGrid.vue
+@@ -134,8 +134,9 @@ function reset() {
+       <CatalogError v-else-if="state === 'error'" @retry="retryLoad" />
+       <CatalogEmpty v-else-if="state === 'empty'" @reset="reset" />
+       <div v-else class="row row-cols-2 product-grid">
+-        <div v-for="p in visible" :key="p.id">
+-          <ProductCard :product="p" />
++        <div v-for="(p, index) in visible" :key="p.id">
++          <!-- Either first-row image can be the category page's largest paint. -->
++          <ProductCard :product="p" :eager="initialCategory !== 'all' && index < 2" />
+         </div>
+       </div>
+     </div>
+diff --git a/app/components/ProductCard.vue b/app/components/ProductCard.vue
+index f674f14..b697397 100644
+--- a/app/components/ProductCard.vue
++++ b/app/components/ProductCard.vue
+@@ -1,7 +1,7 @@
+ <script setup lang="ts">
+ import { categories, type Product } from '~/utils/catalog.mjs'
+ 
+-const props = defineProps<{ product: Product }>()
++const props = defineProps<{ product: Product; eager?: boolean }>()
+ const categoryName = computed(() => categories.find(c => c.slug === props.product.category)?.name)
+ const titleId = useId()
+ const priceId = useId()
+@@ -15,7 +15,10 @@ const priceId = useId()
+     :aria-describedby="priceId"
+   >
+     <div class="product-image">
+-      <img :src="'/images/' + product.slug + '.webp'" alt="" width="1024" height="1024" loading="lazy" decoding="async">
++      <img :src="'/images/' + product.slug + '.webp'"
++           :srcset="imageSrcset(product.slug, 'product')"
++           sizes="(min-width: 1312px) 336px, (min-width: 1024px) calc(27.34vw - 23px), (min-width: 576px) calc(41vw - 23px), (min-width: 360px) calc(41vw - 19px), calc(82vw - 28px)"
++           alt="" width="1024" height="1024" :loading="eager ? 'eager' : 'lazy'" decoding="async">
+     </div>
+     <div class="product-body">
+       <span class="product-category">{{ categoryName }}</span>
+diff --git a/app/pages/category/[slug].vue b/app/pages/category/[slug].vue
+index e9c4527..a9b6515 100644
+--- a/app/pages/category/[slug].vue
++++ b/app/pages/category/[slug].vue
+@@ -34,7 +34,9 @@ usePageSeo(title + ' | گرایند', category.description, '/category/' + categ
+           <h1 id="category-title">{{ title }}</h1>
+           <p>{{ category.description }}</p>
+         </div>
+-        <img :src="'/images/category-' + category.slug + '.webp'" :alt="category.imageAlt ?? ''"
++        <img :src="'/images/category-' + category.slug + '.webp'"
++             :srcset="imageSrcset('category-' + category.slug, 'category')"
++             sizes="(min-width: 768px) 216px, 152px" :alt="category.imageAlt ?? ''"
+              width="800" height="800" loading="eager" fetchpriority="high">
+       </section>
+     </div>
+diff --git a/app/pages/index.vue b/app/pages/index.vue
+index 1a1dc1e..4763574 100644
+--- a/app/pages/index.vue
++++ b/app/pages/index.vue
+@@ -61,7 +61,9 @@ onMounted(() => {
+         </div>
+       </div>
+       <div class="col-md-6 col-lg-7 hero-media">
+-        <img src="/images/hero.webp" width="1536" height="1024" loading="eager" fetchpriority="high"
++        <img src="/images/hero.webp" :srcset="imageSrcset('hero', 'hero')"
++             sizes="(min-width: 992px) 720px, (min-width: 768px) 576px, (min-width: 576px) calc(92vw - 29px), calc(110.4vw - 35px)"
++             width="1536" height="1024" loading="eager" fetchpriority="high"
+              alt="آسیاب برقی با مخزن دانه‌های قهوه در کنار فنجان و چند دانه قهوه">
+       </div>
+     </div>
+@@ -80,7 +82,10 @@ onMounted(() => {
+             <h3>{{ tile.name }}</h3>
+             <p>{{ categorySummaries[tile.slug] }}</p>
+           </div>
+-          <img :src="'/images/category-' + tile.slug + '.webp'" alt="" width="800" height="800" loading="lazy" decoding="async">
++          <img :src="'/images/category-' + tile.slug + '.webp'"
++               :srcset="imageSrcset('category-' + tile.slug, 'category')"
++               sizes="(min-width: 1200px) 205px, (min-width: 992px) 160px, 144px"
++               alt="" width="800" height="800" loading="lazy" decoding="async">
+           <span class="category-action">
+             مشاهده دسته
+             <svg width="22" height="18" viewBox="0 0 22 18" fill="none" stroke="currentColor"
+@@ -118,7 +123,10 @@ onMounted(() => {
+         </nav>
+       </div>
+       <div class="col-lg-5">
+-        <img class="guide-image" src="/images/guide-brewing.webp" width="1200" height="900"
++        <img class="guide-image" src="/images/guide-brewing.webp"
++             :srcset="imageSrcset('guide-brewing', 'guide')"
++             sizes="(min-width: 1312px) 486px, (min-width: 992px) calc(41.67vw - 61px), calc(100vw - 80px)"
++             width="1200" height="900"
+              alt="آسیاب دستی و دریپر سبز روی قوری شیشه‌ای و ترازوی قهوه در کنار پنجره"
+              loading="lazy" decoding="async">
+       </div>
+diff --git a/app/pages/product/[slug].vue b/app/pages/product/[slug].vue
+index fb21e5e..b9e91a6 100644
+--- a/app/pages/product/[slug].vue
++++ b/app/pages/product/[slug].vue
+@@ -51,7 +51,9 @@ const labels = {
+     </nav>
+ 
+     <div class="product-overview">
+-      <img class="detail-image" :src="'/images/' + product.slug + '.webp'" :alt="product.name"
++      <img class="detail-image" :src="'/images/' + product.slug + '.webp'"
++           :srcset="imageSrcset(product.slug, 'product')" :alt="product.name"
++           sizes="(min-width: 1312px) 506px, (min-width: 768px) calc(41vw - 29px), calc(82vw - 26px)"
+            width="1024" height="1024" loading="eager" fetchpriority="high">
+ 
+       <div class="product-info">
+diff --git a/app/utils/imageSrcset.ts b/app/utils/imageSrcset.ts
+new file mode 100644
+index 0000000..09df5dd
+--- /dev/null
++++ b/app/utils/imageSrcset.ts
+@@ -0,0 +1,15 @@
++// Each list ends with the original WebP. Widths match public/images/responsive.
++const widths = {
++  hero: [432, 576, 720, 840, 1152, 1536],
++  guide: [352, 512, 704, 960, 1200],
++  category: [160, 224, 320, 448, 800],
++  product: [160, 272, 352, 512, 704, 1024]
++} as const
++
++export function imageSrcset(name: string, kind: keyof typeof widths) {
++  const candidates = widths[kind]
++  return candidates.map((width, index) => {
++    const file = index === candidates.length - 1 ? name : `responsive/${name}-${width}`
++    return `/images/${file}.webp ${width}w`
++  }).join(', ')
++}
+diff --git a/nuxt.config.ts b/nuxt.config.ts
+index 3b7e189..0c5db1f 100644
+--- a/nuxt.config.ts
++++ b/nuxt.config.ts
+@@ -1 +1,24 @@
+-export default defineNuxtConfig({ssr:true,css:['bootstrap/dist/css/bootstrap.rtl.min.css','~/assets/scss/main.scss'],runtimeConfig:{public:{siteUrl:'http://localhost:3000',allowIndex:false}},app:{head:{htmlAttrs:{lang:'fa-IR',dir:'rtl'},meta:[{name:'viewport',content:'width=device-width, initial-scale=1'}]}},typescript:{strict:true},devtools:{enabled:false}})
++import type { NitroConfig } from 'nitropack/types'
++
++export default defineNuxtConfig({
++  ssr: true,
++  css: ['bootstrap/dist/css/bootstrap.rtl.min.css', '~/assets/scss/main.scss'],
++  hooks: {
++    'nitro:config'(config) {
++      // Nuxt's fallback schema omits the Nitro asset compression option.
++      Object.assign(config, { compressPublicAssets: true } satisfies NitroConfig)
++    }
++  },
++  runtimeConfig: { public: { siteUrl: 'http://localhost:3000', allowIndex: false } },
++  app: {
++    head: {
++      htmlAttrs: { lang: 'fa-IR', dir: 'rtl' },
++      meta: [{ name: 'viewport', content: 'width=device-width, initial-scale=1' }],
++      link: [
++        { rel: 'preload', href: '/fonts/Vazirmatn.woff2', as: 'font', type: 'font/woff2', crossorigin: 'anonymous' }
++      ]
++    }
++  },
++  typescript: { strict: true },
++  devtools: { enabled: false }
++})

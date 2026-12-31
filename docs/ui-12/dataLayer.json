@@ -1,0 +1,30 @@
+[
+  {
+    "event": "view_item",
+    "ecommerce": {
+      "currency": "IRR",
+      "items": [
+        {
+          "item_id": "1",
+          "item_name": "آسیاب دستی قهوه",
+          "price": 38000000
+        }
+      ]
+    },
+    "demo": true
+  },
+  {
+    "event": "generate_lead",
+    "ecommerce": {
+      "currency": "IRR",
+      "items": [
+        {
+          "item_id": "1",
+          "item_name": "آسیاب دستی قهوه",
+          "price": 38000000
+        }
+      ]
+    },
+    "demo": true
+  }
+]

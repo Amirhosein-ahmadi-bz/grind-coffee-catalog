@@ -1,0 +1,32 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> test
+> node --test tests/*.test.mjs
+
+✔ only successful loads expose a count, including zero (4.389672ms)
+✔ initial error demo recovers with current filters and ignores duplicate retries (0.747809ms)
+✔ repeat mode fails on each retry until replaced by another simulation (0.510731ms)
+✔ switching to empty results cancels a pending error (0.467166ms)
+✔ disposing the catalog cancels a pending response (0.900744ms)
+✔ restore shared selection and reject invalid or duplicate parameters (1.731535ms)
+✔ URL filters cannot override a dedicated category (0.293601ms)
+✔ Persian and Arabic digits match the Latin model number (0.711976ms)
+✔ six unique products (1.924789ms)
+✔ category (0.919772ms)
+✔ ascending and descending without mutation (0.178662ms)
+✔ empty and search (0.255366ms)
+✔ synthetic event and rial conversion (1.116321ms)
+✔ category, query and price ordering compose without changing the source (1.205252ms)
+✔ Persian search normalizes letters and half spaces on both sides (0.457062ms)
+✔ rapid inquiries complete once, only after the simulation finishes (10.711239ms)
+✔ failures remain retryable and only a successful retry converts (1.880684ms)
+✔ disposing a product page cancels its pending conversion (0.55764ms)
+✔ responsive sources exist, increase in width and end with the original WebP (8.142648ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 752.111737
